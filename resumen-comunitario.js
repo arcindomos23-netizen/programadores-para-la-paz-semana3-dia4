@@ -1,6 +1,7 @@
 const actividades = [
     "Revisar propuestas recibidas",
     "Confirmar fuentes de información",
+    "confirmar veracidad de la información",
     "Publicar mensajes claros",
     "Hacer seguimiento a compromisos"
   ]

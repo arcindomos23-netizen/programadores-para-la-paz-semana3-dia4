@@ -1,8 +1,8 @@
 Reflexión sobre listas y participación – Semana 3 Día 4
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Arcindo Mosquera
+Fecha:26/06/2026
+Nombre de la rama:arcindo_mosquera
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
@@ -19,3 +19,4 @@ En tu respuesta menciona al menos dos de estas ideas:
 - lenguaje claro
 
 Respuesta:
+Organizar la información comunitaria en listas estructuradas es un pilar fundamental para fortalecer la participación ciudadana, ya que permite que cualquier vecino comprenda los proyectos en marcha sin barreras técnicas. Cuando los datos colectivos se presentan de forma ordenada y abierta, se promueve la transparencia y se facilita un seguimiento comunitario real sobre los compromisos adquiridos en el barrio. Además, contar con registros claros y fáciles de entender es la herramienta más efectiva para la prevención de desinformación, evitando rumores que dividan a la población. En última instancia, este orden digital e institucional no solo optimiza la gestión del territorio, sino que consolida la confianza mutua entre los líderes y los habitantes.

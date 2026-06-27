@@ -1,4 +1,4 @@
-const comunidades = ["Barrio La Paz", "Comunidad Escolar", "Junta Juvenil"]
+const comunidades = ["Barrio La Paz", "Comunidad Escolar", "Junta Juvenil", "Plataforma", "CMJ", "GRUPO DE BAILE"]
 
 console.log("Recorrido de un array con for...of")
 

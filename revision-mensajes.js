@@ -2,7 +2,8 @@ const mensajes = [
     "Invitación a reunión comunitaria",
     "Aviso sin fecha confirmada",
     "Convocatoria con lugar y hora definidos",
-    "Mensaje que debe revisarse antes de publicar"
+    "Mensaje que debe revisarse antes de publicar",
+    "Alertas sobre seguridad o eventos importantes"
   ]
   
 console.log("Revisión de mensajes comunitarios con for tradicional:")
